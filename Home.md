@@ -1,5 +1,3 @@
-![](http://rchase.com/warjammer-logo.png)
-
 Welcome to the WarJammer wiki!
 
 ![](http://rchase.com/warjammer-2.png)
