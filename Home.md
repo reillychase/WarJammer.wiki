@@ -1,7 +1,7 @@
 Welcome to the WarJammer wiki!
 
 
-![](http://rchase.com/warjammer-win10.png)
+<center>![](http://rchase.com/warjammer-win10.png)</center>
 
 Clan Invite Attack:
 
