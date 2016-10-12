@@ -1,6 +1,5 @@
 Welcome to the WarJammer wiki!
-
-![](http://rchase.com/warjammer-2.png)
+![](https://www.dropbox.com/s/m4vmvmmw5wsjh88/warjammer-1.PNG?dl=0)
 
 Clan Invite Attack:
 
